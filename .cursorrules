@@ -1,0 +1,27 @@
+# Dr. Roop Singh Yadav — Executive Portfolio Design Rules
+
+THEME:
+- Background: Deep Navy #0A0F1C
+- Cards: Slate #1E293B
+- Accent: Cyan #06B6D4 and Gold #C9A84C
+- Text: White #F8FAFC and muted #94A3B8
+
+TYPOGRAPHY:
+- Font: Inter (Google Fonts)
+- Headlines: font-bold tracking-tight
+- Body: font-light leading-relaxed
+
+STYLE RULES:
+- Minimal. Clean. Premium. No clutter.
+- Large sections with breathing room (py-24 minimum)
+- Subtle fade-in animations using Framer Motion (opacity 0→1, y 20→0)
+- No bouncy or playful animations
+- Hover states: subtle cyan border glow or gold underline
+- Mobile-first responsive
+
+COMPONENT RULES:
+- All components in /components folder
+- All data in /data folder as .ts files
+- All images in /public folder
+- Use Next.js Image component for all photos
+- No hardcoded content inside JSX — always pull from data files
