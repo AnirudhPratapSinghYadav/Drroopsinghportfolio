@@ -25,7 +25,7 @@ export default function Footer() {
                 <span className="text-slate-400"> Yadav</span>
               </span>
             </Link>
-            <p className="text-slate-500 text-sm mt-1">Chief Scientific & Technical Officer</p>
+            <p className="text-slate-500 text-sm mt-1">Chief Scientific Officer & Technical</p>
             <p className="text-slate-600 text-xs mt-2">Leading 85+ scientists across global R&D teams</p>
           </div>
           <div>

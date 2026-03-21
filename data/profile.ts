@@ -1,6 +1,6 @@
 export const HERO = {
   name: "Dr. Roop Singh Yadav",
-  title: "Chief Scientific & Technical Officer",
+  title: "Chief Scientific Officer & Technical",
   subtitle: "Ph.D. · CChem · CSci · FRSC",
   tagline: "Global Pharma & CDMO R&D Leader | 24+ Years | 10+ Patents",
   quote: "Innovation, Development, Enhancement and Acceleration",
@@ -13,9 +13,9 @@ export const HERO = {
 
 export const ABOUT = {
   paragraphs: [
-    "Dr. Roop Singh Yadav, Ph.D., FRSC, is Chief Scientific & Technical Officer at Alcedo Pharmachem, bringing over 24 years of expertise in pharmaceutical R&D, API development, and CDMO operations. His career spans end-to-end technology leadership from bench-scale research to commercial manufacturing across multiple continents.",
+    "Dr. Roop Singh Yadav, Ph.D., FRSC, is Chief Scientific Officer & Technical at Alcedo Pharmachem, bringing over 24 years of expertise in pharmaceutical R&D, API development, and CDMO operations. His career spans end-to-end technology leadership from bench-scale research to commercial manufacturing across multiple continents.",
     "A Fellow of the Royal Society of Chemistry (FRSC) and Chartered Chemist (CChem), Dr. Yadav has pioneered innovations in flow chemistry, green chemistry, and biocatalysis. At DSM Sinochem (now Centrient Pharmaceuticals), he received three consecutive Global Excellence Awards (2014–2016) and co-invented the Caspofungin isolation process patented globally.",
-    "Today he leads 85+ scientists at Alcedo Pharmachem, driving strategy for pharma excipients, advanced intermediates, and APIs. He represents the company at CPHI, DCAT, IPEC, AAPS, FCS, and universities globally. Member of The Institute of Science & Technology.",
+    "Today he leads a team of 85+ in R&D, analytical and technology, driving strategy for pharma excipients, advanced intermediates, and APIs. He represents the company at CPHI, DCAT, IPEC, AAPS, FCS, and universities globally. Member of Science Council, Lean, Kaizen. API, CRDMO R&D operations and pharmaceutical development.",
   ],
   highlights: [
     { icon: "Globe", text: "Global Operations" },
@@ -24,12 +24,12 @@ export const ABOUT = {
     { icon: "Microscope", text: "Flow Chemistry Pioneer" },
   ],
   philosophy: [
-    "Science must serve people — from molecule to market.",
+    "Science must serve people — from bench to batch.",
     "Continuous improvement through lean and Toyota TPS principles.",
     "Green chemistry as a non-negotiable in process design.",
   ],
-  quoteBlock: "My work bridges the bench and the boardroom — from molecule to market.",
-  badges: ["FRSC", "RSC", "IIT Roorkee", "IIT Chennai", "Toyota TPS", "IST"],
+  quoteBlock: "My work bridges the bench and the boardroom — from bench to batch.",
+  badges: ["FRSC", "RSC", "IIT Roorkee", "IIT Chennai", "Toyota TPS", "IST", "Science Council", "Lean", "Kaizen"],
 };
 
 export const COMPETENCIES = [
@@ -58,70 +58,73 @@ export const COMPETENCIES = [
 export const EXPERIENCE = [
   {
     company: "Alcedo Pharmachem Pvt. Ltd.",
-    role: "Chief Scientific & Technical Officer (CSTO)",
-    dates: "Apr 2024 – Present",
-    location: "Greater Hyderabad Area",
+    role: "Chief Scientific Officer & Technical (CSTO)",
+    dates: "Jul 2020 – Present",
+    location: "Hyderabad, India",
     badge: "⬆ Promoted to CSTO · Apr 2024",
     bullets: [
-      "Leading end-to-end R&D and technology operations across pharma chemicals, polymers, excipients, APIs, and specialty chemicals.",
-      "Driving chemical process R&D, MSAT, analytical sciences, and CDMO/CRAMS operations.",
-      "Championing green chemistry and continuous flow chemistry initiatives.",
-      "Representing company at DCAT Week 2025 and industry conferences.",
+      "Accountable for R&D, Analytical and technical operations for APIs, advanced intermediates, pharmaceutical excipients and complex pharma polymer excipients, overseeing full product lifecycle and managing cross-functional workforce.",
+      "Manage R&D budget and P&L, deliver cost reductions through process optimization, DoE/QbD, flow chemistry and biocatalysis technologies.",
+      "Spearhead international CDMO collaborations and expanding global export footprint.",
+      "Oversee global regulatory dossier preparation (DMFs, CEPs) and external audits, achieving 100% pass rates.",
     ],
   },
   {
-    company: "Alcedo Pharmachem Pvt. Ltd.",
-    role: "Vice President – R&D Technical",
-    dates: "Jul 2021 – Mar 2024",
-    location: "Hyderabad",
+    company: "Laxai Life Science",
+    role: "Sr. Director (General Manager), APIs R&D",
+    dates: "Sep 2019 – Jun 2020",
+    location: "Hyderabad, India",
     badge: null,
     bullets: [
-      "Managed R&D technical operations and strategic initiatives.",
-      "Oversaw technology transfer and scale-up processes.",
+      "Led API R&D operations as core member of senior leadership, directly supervising 80–90 senior scientists and managers.",
+      "Directed non-infringing route design, route scouting, process optimization using QbD, PAT, biocatalyst process to achieve CQAs from lab to pilot scale.",
+      "Launched new business segment for CDMO & electronic chemicals, managing lifecycle from molecule selection through scale-up and commercial approval.",
     ],
   },
   {
-    company: "Alcedo Pharmachem Pvt. Ltd.",
-    role: "Associate Vice President – R&D",
-    dates: "Jul 2020 – Jun 2021",
-    location: "Hyderabad",
+    company: "Cadchem Laboratories Limited",
+    role: "Vice President, Chemistry, Technology & Manufacturing – APIs",
+    dates: "Mar 2018 – Aug 2019",
+    location: "Punjab, India",
     badge: null,
-    bullets: ["Led R&D team and innovation pipeline development."],
-  },
-  {
-    company: "Laxai Life Sciences Pvt. Ltd.",
-    role: "Senior Leadership – R&D",
-    dates: "Prior to 2020",
-    location: "India",
-    badge: null,
-    bullets: ["CRDMO operations and pharmaceutical development."],
-  },
-  {
-    company: "Cadchem Organics Ltd.",
-    role: "Technical & R&D Leadership",
-    dates: "Earlier Career",
-    location: "India",
-    badge: null,
-    bullets: ["API development and process chemistry."],
-  },
-  {
-    company: "Centrient Pharmaceuticals (DSM Sinochem)",
-    role: "R&D Scientist / Inventor",
-    dates: "Earlier Career",
-    location: "Netherlands / Global",
-    badge: "🏆 3× Global Excellence Award",
     bullets: [
-      "Inventor on Caspofungin isolation patent (EP/20131023).",
-      "Pharmaceutical process development.",
+      "Headed process R&D, Analytical, Technology, and Manufacturing teams, overseeing commercial scale-up of multiple complex API processes.",
+      "API development, process chemistry and manufacturing (science and technology). Commissioned API production facilities, directed P&L strategy and manufacturing initiatives.",
     ],
   },
   {
-    company: "DSM Sinochem Pharmaceuticals",
-    role: "Research Scientist",
-    dates: "Earlier Career",
-    location: "Netherlands",
+    company: "Centrient Pharmaceuticals (Formerly DSM Sinochem)",
+    role: "Sr. Manager / Head R&DT (New Technologies) – APIs",
+    dates: "Apr 2010 – Feb 2018",
+    location: "India & The Netherlands",
+    badge: "🏆 3× Global Operational Excellence Award (2014–16)",
+    bullets: [
+      "Led global process R&D, Analytical, technology transfer, and CMO engagement strategies for cost-reduction and capacity enhancement.",
+      "Fully integrated technology of Statins (Atorvastatin, Rosuvastatin and Pitavastatin). Pioneered green chemistry with biocatalysts, green solvents, and continuous processing via SELECT framework.",
+      "Key member for commissioning new R&D and manufacturing facilities from scratch, multi-million dollar projects.",
+    ],
+  },
+  {
+    company: "Alivus Life Sciences Ltd (Formerly Glenmark Pharmaceuticals)",
+    role: "Research Scientist, R&D APIs – Group Leader",
+    dates: "Oct 2007 – Apr 2010",
+    location: "Mumbai, India",
     badge: null,
-    bullets: ["API process development and scale-up."],
+    bullets: [
+      "Directed as group leader for team of senior scientists in complex API development, focusing on non-infringing route design and polymorphism screening.",
+      "Successfully scaled challenging molecules, implemented PAT and QbD tools. Responsible for FTO and Right First Time for APIs development and scale-up.",
+    ],
+  },
+  {
+    company: "Vitalife Laboratories (Arch Pharma Labs)",
+    role: "Asst. Manager R&D APIs & CDMO",
+    dates: "Sep 2004 – Oct 2007",
+    location: "Gurugram, India",
+    badge: null,
+    bullets: [
+      "Led early-stage API process development leveraging enzymatic technology and green chemistry for global CDMO clients.",
+      "Delivered scalable, cost-effective processes maintaining strict compliance with international regulatory norms, passing all customer and vendor audits.",
+    ],
   },
 ];
 

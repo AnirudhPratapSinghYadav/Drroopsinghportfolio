@@ -49,7 +49,7 @@ export default function Quote() {
           transition={{ duration: 0.6, delay: 0.4 }}
           className="text-muted text-sm mb-12"
         >
-          — Dr. Roop Singh Yadav, FRSC · Chief Scientific & Technical Officer
+          — Dr. Roop Singh Yadav, FRSC · Chief Scientific Officer & Technical
         </motion.p>
         <motion.div
           initial={{ opacity: 0, y: 20 }}

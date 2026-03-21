@@ -5,7 +5,7 @@ import { motion, useInView } from "framer-motion";
 import { EXPERIENCE } from "@/data/profile";
 import SectionMolecules from "@/components/SectionMolecules";
 
-const CAREER_ARC = ["Research Scientist", "R&D Scientist", "Director", "VP", "CSTO"];
+const CAREER_ARC = ["Asst. Manager", "Group Leader", "Sr. Manager", "VP", "CSTO"];
 
 export default function Experience() {
   const ref = useRef(null);

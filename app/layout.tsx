@@ -5,7 +5,7 @@ const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://dr-roop-singh-yadav
 
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
-  title: "Dr. Roop Singh Yadav | Chief Scientific & Technical Officer",
+  title: "Dr. Roop Singh Yadav | Chief Scientific Officer & Technical",
   description: "Executive portfolio of Dr. Roop Singh Yadav, Ph.D., FRSC - Global Pharma & CDMO Leader with 24+ years, 10+ patents, and 85+ scientists led.",
   openGraph: {
     title: "Dr. Roop Singh Yadav | CSTO · Global Pharma & CDMO Leader",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Dr. Roop Singh Yadav | Chief Scientific & Technical Officer",
+    title: "Dr. Roop Singh Yadav | Chief Scientific Officer & Technical",
     description: "Global Pharma & CDMO Leader · 24+ years · 10+ Patents",
   },
   robots: {
