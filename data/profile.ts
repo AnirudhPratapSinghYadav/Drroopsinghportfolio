@@ -14,7 +14,7 @@ export const HERO = {
 export const ABOUT = {
   paragraphs: [
     "Dr. Roop Singh Yadav, Ph.D., FRSC, is Chief Scientific Officer & Technical at Alcedo Pharmachem, bringing over 24 years of expertise in pharmaceutical R&D, API development, and CDMO operations. His career spans end-to-end technology leadership from bench-scale research to commercial manufacturing across multiple continents.",
-    "A Fellow of the Royal Society of Chemistry (FRSC) and Chartered Chemist (CChem), Dr. Yadav has pioneered innovations in flow chemistry, green chemistry, and biocatalysis. At DSM Sinochem (now Centrient Pharmaceuticals), he received three consecutive Global Excellence Awards (2014–2016) and co-invented the Caspofungin isolation process patented globally.",
+    "A Fellow of the Royal Society of Chemistry (FRSC), Chartered Chemist (CChem) and Chartered Scientist (CSci), Dr. Yadav has pioneered innovations in flow chemistry, green chemistry, and biocatalysis. At DSM Sinochem (now Centrient Pharmaceuticals), he received three consecutive Global Excellence Awards (2014–2016) and co-invented the Caspofungin isolation process patented globally.",
     "Today he leads a team of 85+ in R&D, analytical and technology, driving strategy for pharma excipients, advanced intermediates, and APIs. He represents the company at CPHI, DCAT, IPEC, AAPS, FCS, and universities globally. Member of Science Council, Lean, Kaizen. API, CRDMO R&D operations and pharmaceutical development.",
   ],
   highlights: [
@@ -232,6 +232,8 @@ export const GALLERY_POSTS = [
 export const DEGREES = [
   { degree: "Ph.D. in Chemistry", institution: "Jiwaji University, Gwalior", year: "2002", focus: "Synthesis, Characterization, and Reactivity of Tri-organotin(IV) complexes containing Sn-S bonds." },
   { degree: "M.Sc. in Organic Chemistry", institution: "Jiwaji University, Gwalior", year: "1999", focus: null },
+  { degree: "Project Fellow in Chemistry", institution: "Jiwaji University, Gwalior", year: "2003–2004", focus: "UGC major project focused on synthesis and ligation behavior of organohalogen bearing hybrid ligands." },
+  { degree: "Visiting Faculty (Chemistry & Industrial Analysis)", institution: "Jiwaji University & affiliated colleges, Gwalior", year: "1999–2004", focus: "Taught undergraduate and postgraduate students, conducting practical sessions on instrumentation and commercial methods of analysis." },
   { degree: "Post Graduate Certificate in Senior Leadership", institution: "Xavier School of Management (XLRI), Jamshedpur", year: "2022–2023", focus: "Awarded Excellent Grade for research on Pharmaceutical Sustainability." },
 ];
 
